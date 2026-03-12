@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B13-A5</title>
+
+    <!-- daisy UI + tailwind css -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- custom css -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body
+    class="bg-[#F8FAFC] py-16 min-h-screen flex justify-center items-center"
+  >
+    <div
+      class="bg-[#FFFFFF] grid grid-cols-1 gap-4 w-4/12 mx-auto p-8 rounded-md"
+    >
+      <div class="flex flex-col items-center justify-center">
+        <img src="./assets/github-logo.png" alt="" srcset="" />
+        <h2 class="mt-6 mb-1 font-semibold text-2xl">GitHub Issues Tracker</h2>
+        <p class="font-normal text-[16px]">Sign in to manage your issues</p>
+      </div>
+      <div class="input-area mt-6 mb-6">
+        <fieldset class="fieldset">
+          <legend class="fieldset-legend font-medium text-[16px]">
+            Username
+          </legend>
+          <input
+            id="userName"
+            type="text"
+            class="w-full border-1 border-[#999999] rounded-[8px]"
+            placeholder="Enter Username"
+          />
+          <p class="label text-[#4A00FF] text-[14px]">Default: admin</p>
+        </fieldset>
+        <fieldset class="fieldset">
+          <legend class="fieldset-legend font-medium text-[16px]">
+            Password
+          </legend>
+          <input
+            id="password"
+            type="password"
+            class="w-full p-4 border-1 border-[#999999] rounded-[8px]"
+            placeholder="Enter Password"
+          />
+          <p class="label text-[#4A00FF] text-[14px]">Default: admin123</p>
+        </fieldset>
+      </div>
+
+      <button
+        id="btn-login"
+        class="bg-[#4A00FF] text-[#ffffff] rounded-[8px] text-[16px] p-4 mb-6"
+      >
+        Sign In
+      </button>
+      <div class="separeate-area">
+        <span class="or">OR</span>
+        <hr class="border-[#999] hr" />
+      </div>
+      <div class="crendential-area">
+        <p class="text-center mb-3 text-[14px]">Demo Credentials:</p>
+        <div
+          class="credential-info p-6 bg-[#F8FAFC] flex flex-col justify-center items-center rounded-[8px]"
+        >
+          <p class="text-[16px]">
+            <span class="font-semibold">Username: </span>admin
+          </p>
+          <p class="text-[16px]">
+            <span class="font-semibold">Password: </span>admin123
+          </p>
+        </div>
+      </div>
+    </div>
+    <script src="./script/login.js"></script>
+  </body>
+</html>
